@@ -808,6 +808,3 @@ This project is designed for educational purposes. Feel free to:
 4. Add new data types or SQL features
 5. Implement missing features
 
-## License
-
-This project is open source and available under the MIT License.
